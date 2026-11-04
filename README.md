@@ -4,7 +4,8 @@ A promotional website for CANE fresh-pressed sugarcane juice, with a rotating 3D
 
 ## Pages
 
-- `/` — interactive product showcase and Sobrello feature
+- `/` — CANE at Surrey Street Market, sample invitation and customer photography
+- `/flavours.html` — interactive product showcase and Sobrello feature
 - `/our-roots.html` — brand story and market photography
 - `/find-your-cane.html` — address, opening hours, directions, and embedded Google Map
 
