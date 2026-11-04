@@ -9,8 +9,8 @@ Buildless promotional website. Serve `dist` using any static HTTP server.
 - Original Instagram photos supplied in the parent project's IG-pics folder.
 - £7 price and opening information supplied by the user.
 
-## Content awaiting confirmation
-Sobrello and its ingredients are confirmed in the saved Instagram post. “Pure cane” describes the unflavoured juice; the official product name is unconfirmed. The second flavour uses the explicit placeholder “Flavour two”. Update the `flavours` array in dist/app.js and initial HTML button labels once the names are supplied. The 3D bottle is an illustrative model based on the photographed bottle and green CANE branding.
+## Product content
+The user confirmed pure sugarcane juice, lime and ginger, and Sobrello. Sobrello ingredients are confirmed in the saved Instagram post. The 3D bottle is an illustrative model based on the photographed bottle and green CANE branding.
 
 ## Assets
 Photos and brand logo: supplied CANE Instagram archive, https://www.instagram.com/drinkcaneuk/ .

@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const flavours=[{name:'Pure cane',note:'Just the plant. Beautifully simple.',colour:0xd0c477,tag:'FRESH-PRESSED SUGARCANE'},{name:'Flavour two',note:'Discover the full collection at the market.',colour:0xd8a657,tag:'THE CANE COLLECTION'},{name:'Sobrello',note:'Hibiscus. Cinnamon. Fresh ginger.',colour:0x792d2f,tag:'HIBISCUS · CINNAMON · GINGER'}];
+const flavours=[{name:'Pure cane',note:'Just the plant. Beautifully simple.',colour:0xd0c477,tag:'FRESH-PRESSED SUGARCANE'},{name:'Lime & ginger',note:'A little citrus. A little kick.',colour:0xc3c87a,tag:'SUGARCANE · LIME · GINGER'},{name:'Sobrello',note:'Hibiscus. Cinnamon. Fresh ginger.',colour:0x792d2f,tag:'HIBISCUS · CINNAMON · GINGER'}];
 const buttons=[...document.querySelectorAll('[data-flavour]')];
 const experience=$('.experience');let flavour=0,progress=0,manualRotation=0,bottle,liquid,label,renderer,scene,camera,labels=[],pending=false,lastPhase=-1,visible=true;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
