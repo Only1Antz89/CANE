@@ -1,20 +1,31 @@
 # CANE
 
-Buildless promotional website. Serve `dist` using any static HTTP server.
+A promotional website for CANE fresh-pressed sugarcane juice, with a rotating 3D bottle, scroll-driven cane-to-bottle illustration, and three flavours: pure cane, lime & ginger, and Sobrello.
 
-## Features
-- Locally bundled Three.js bottle with scroll-driven rotation and three flavour states.
-- Scroll-driven sugarcane, press rollers and juice filling illustration.
-- Responsive layouts, keyboard-operable flavour controls, reduced-motion support, CSS bottle fallback.
-- Original Instagram photos supplied in the parent project's IG-pics folder.
-- £7 price and opening information supplied by the user.
+## Pages
 
-## Product content
-The user confirmed pure sugarcane juice, lime and ginger, and Sobrello. Sobrello ingredients are confirmed in the saved Instagram post. The 3D bottle is an illustrative model based on the photographed bottle and green CANE branding.
+- `/` — interactive product showcase and Sobrello feature
+- `/our-roots.html` — brand story and market photography
+- `/find-your-cane.html` — address, opening hours, directions, and embedded Google Map
+
+## Run locally
+
+From the repository root:
+
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
+```
+
+Open http://127.0.0.1:4173. There is no build or installation step. Vercel serves `dist/` using the included `vercel.json` configuration.
+
+## Implementation
+
+Static HTML, CSS and JavaScript with a locally bundled Three.js 0.170.0 module. Includes responsive layouts, keyboard-operable flavour controls, reduced-motion support and a CSS bottle fallback. The 3D bottle is an illustrative model based on CANE photography and branding.
+
+Google Maps requires an internet connection. Instagram and directions buttons link to external services.
 
 ## Assets
-Photos and brand logo: supplied CANE Instagram archive, https://www.instagram.com/drinkcaneuk/ .
-Three.js 0.170.0: MIT, https://github.com/mrdoob/three.js .
 
-## Verification
-JavaScript syntax checked. Browser verified desktop and mobile breakpoint layouts, image loading, WebGL rendering, flavour controls and process stages. External destination URLs are links, with no ecommerce or order processing implied.
+Photos and logo: CANE Instagram archive supplied for this project, https://www.instagram.com/drinkcaneuk/ . Brand assets remain the property of their respective owner.
+
+Three.js: MIT licensed, https://github.com/mrdoob/three.js . See `dist/assets/three-LICENSE.txt`.
