@@ -1,34 +1,234 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#304e3b"><meta name="description" content="Nature’s original refreshment. Discover CANE fresh-pressed sugarcane juice. Find us at Surrey Street Market, Croydon, every Saturday and Sunday. Bottles £7."><title>The flavours — CANE</title><link rel="icon" href="assets/brand.jpg"><link rel="stylesheet" href="style.css"></head>
-<body>
-<a class="skip" href="/our-roots.html">Skip to our story</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#304e3b"><meta name="description" content="Watch how CANE fresh-pressed sugarcane juice is made — cut, bundled, cold-pressed, infused with real botanicals, poured cold, and finished into three flavours at Surrey Street Market, Croydon. Bottles £7."><title>The flavours — CANE</title><link rel="icon" href="assets/brand.jpg"><link rel="stylesheet" href="style.css?v=9"></head>
+<body class="flavours-page">
+<a class="skip" href="#signature-sobrella">Skip to Sobrello</a>
 <header class="header"><a href="/" class="wordmark" aria-label="CANE home">CANE<span>FRESH FROM THE PRESS</span></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/flavours.html" aria-current="page">The flavours</a><a href="/our-roots.html">Our roots</a><a class="nav-visit" href="/find-your-cane.html">Find your CANE <span>↗</span></a></nav></header>
 <main>
-<section class="experience" id="collection" aria-label="Explore CANE and the pressing process">
-<div class="experience-sticky">
-<div class="bottle-panel">
-<div class="panel-top"><span>PLANT. PRESS. POUR.</span><span>CROYDON, LONDON</span></div>
-<div class="giant-type" aria-hidden="true">CANE</div>
-<div class="bottle-scene" id="bottle-scene" role="img" aria-label="Rotating CANE bottle"><div class="bottle-fallback"><div class="fallback-cap"></div><div class="fallback-label"><img src="assets/brand.jpg" alt="CANE"></div></div></div>
-<div class="fresh-stamp" aria-hidden="true"><span>FRESHLY</span><i>✳</i><span>PRESSED</span></div>
-<div class="bottle-meta"><div><span class="eyebrow">MEET YOUR NEXT REFRESHMENT</span><h2 id="flavour-name">Pure cane</h2><p id="flavour-note">Just the plant. Beautifully simple.</p></div><div class="price">£7<span>PER BOTTLE</span></div></div>
-<div class="flavour-controls" role="group" aria-label="Select a flavour"><button class="active" data-flavour="0" aria-pressed="true"><i></i><span>01 / Pure cane</span></button><button data-flavour="1" aria-pressed="false"><i></i><span>02 / Lime &amp; ginger</span></button><button data-flavour="2" aria-pressed="false"><i></i><span>03 / Sobrello</span></button></div>
+<section class="story" id="collection" aria-label="How CANE is made — animated scroll story">
+<div class="story-sticky">
+
+  <!-- Ambient sunlit background shifting with scroll -->
+  <div class="story-aura" id="story-aura" aria-hidden="true"></div>
+  <div class="story-watermark" id="story-watermark" aria-hidden="true">CANE</div>
+  <div class="story-top"><span>PLANT. PRESS. POUR.</span><span>SURREY STREET, CROYDON</span></div>
+
+  <!-- Full-bleed Kinetic Animation Stage (100% photorealistic generated imagery & liquid flow) -->
+  <div class="story-stage" id="story-stage">
+
+    <!-- ACT 1 & 2: Whole stalk slices open, then smoothly morphs into real rope-tied cane bundle & feeds press -->
+    <div class="act act-cane" id="act-cane">
+      <div class="cane-bundle-clip" id="cane-bundle-clip">
+        <div class="cane-group" id="cane-group">
+          <div class="hero-stalk-wrap" id="hero-stalk-wrap">
+            <img class="stalk-half stalk-half-left" id="stalk-left" src="assets/prop-cane-stalk.png" alt="Fresh green-and-gold sugarcane stalk sliced in two">
+            <img class="stalk-half stalk-half-right" id="stalk-right" src="assets/prop-cane-stalk.png" alt="">
+            <div class="cut-glint" id="cut-glint" aria-hidden="true"></div>
+            <div class="cut-sparks" id="cut-sparks" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <!-- Real Nano Banana hand-tied hemp rope sugarcane bundle (replaces fake CSS twine!) -->
+          <img class="real-bundle-img" id="real-bundle-img" src="assets/prop-cane-bundle.png" alt="Hand-tied bundle of fresh sugarcane stalks bound with braided hemp twine">
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 3: Real brushed steel roller press -> actively crushing stalks + REAL curved photographic juice pour -->
+    <div class="act act-press" id="act-press">
+      <div class="press-assembly" id="press-assembly">
+        <img class="press-img press-idle" id="press-idle" src="assets/prop-press.png" alt="Brushed stainless-steel sugarcane roller press">
+        <img class="press-img press-active" id="press-active" src="assets/prop-press-crushing.png" alt="Stainless-steel roller press actively crushing sugarcane stalks and pouring fresh golden-green juice">
+        <div class="real-press-flow" id="real-press-flow" aria-hidden="true">
+          <img src="assets/prop-liquid-curve.png" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT 4: Real golden juice streams IN/OUT of swirling botanical mix -->
+    <div class="act act-mix" id="act-mix">
+      <div class="mix-stream mix-stream-in" id="mix-stream-in" aria-hidden="true">
+        <div class="stream-scroll-layer"></div>
+      </div>
+      <div class="mix-stream mix-stream-out" id="mix-stream-out" aria-hidden="true">
+        <div class="stream-scroll-layer"></div>
+      </div>
+      <div class="mix-vortex" id="mix-vortex">
+        <div class="mix-ring ring-citrus" id="ring-citrus" aria-hidden="true"></div>
+        <div class="mix-ring ring-ruby" id="ring-ruby" aria-hidden="true"></div>
+        <div class="mix-pool">
+          <img src="assets/flow-03-infuse.jpg" alt="Fresh lime, ginger, hibiscus and cinnamon swirling in golden sugarcane juice">
+        </div>
+      </div>
+
+      <figure class="bot-token bot-lime" id="bot-lime">
+        <div class="bot-disc"><img src="assets/prop-lime.jpg" alt="Fresh halved lime"></div>
+        <figcaption><strong>Fresh Lime</strong><small>Bright citrus lift</small></figcaption>
+      </figure>
+
+      <figure class="bot-token bot-ginger" id="bot-ginger">
+        <div class="bot-disc"><img src="assets/prop-ginger.jpg" alt="Raw ginger root and slices"></div>
+        <figcaption><strong>Raw Ginger</strong><small>Peppery warming kick</small></figcaption>
+      </figure>
+
+      <figure class="bot-token bot-hibiscus" id="bot-hibiscus">
+        <div class="bot-disc"><img src="assets/prop-hibiscus.jpg" alt="Dried deep-ruby hibiscus petals"></div>
+        <figcaption><strong>Hibiscus</strong><small>Ruby colour &amp; floral tang</small></figcaption>
+      </figure>
+
+      <figure class="bot-token bot-cinnamon" id="bot-cinnamon">
+        <div class="bot-disc"><img src="assets/prop-cinnamon.jpg" alt="Rolled cinnamon bark quills"></div>
+        <figcaption><strong>Cinnamon</strong><small>Warm aromatic spice</small></figcaption>
+      </figure>
+    </div>
+
+    <!-- ACT 5: Real vertical juice stream -> empty clear bottle filling 0% to 100% -> real ribbed cap snap -->
+    <div class="act act-pour" id="act-pour">
+      <div class="pour-real-stream" id="pour-real-stream" aria-hidden="true">
+        <div class="stream-scroll-layer"></div>
+      </div>
+      <div class="pour-bottle-assembly" id="pour-bottle-assembly">
+        <img class="pb-layer pb-empty" id="pb-empty" src="assets/prop-bottle-empty.png" alt="Clear empty uncapped CANE bottle">
+        <div class="pour-inner-stream" id="pour-inner-stream" aria-hidden="true">
+          <div class="stream-scroll-layer"></div>
+        </div>
+        <div class="pb-fill-wrap" id="pb-fill-wrap">
+          <img class="pb-layer pb-full" src="assets/prop-bottle-body-full.png" alt="Chilled clear CANE bottle filled with golden-green juice">
+        </div>
+        <div class="pour-meniscus" id="pour-meniscus" aria-hidden="true"></div>
+        <img class="pb-layer pb-cap" id="pb-cap" src="assets/prop-bottle-cap.png" alt="">
+        <div class="pb-sheen" id="pb-sheen" aria-hidden="true"></div>
+        <div class="pb-shadow" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <!-- ACT 6: One sealed bottle splits & expands into all 3 realistic flavours -->
+    <div class="act act-trio" id="act-trio" aria-hidden="true">
+      <div class="finale-header" id="finale-header">
+        <p class="eyebrow">06 / 06 · ONE CRAFT, THREE FLAVOURS</p>
+        <h2>One bottle. <em>Three ways to sip.</em></h2>
+        <p>Every bottle begins with the same cold-pressed sugarcane — finished three ways.</p>
+      </div>
+
+      <div class="trio-stage" id="trio-stage">
+        <article class="trio-item" data-flavour-card="0" tabindex="0" role="button" aria-pressed="false" aria-label="01 Pure cane, £7. Just the plant. Beautifully simple.">
+          <div class="trio-bottle-wrap">
+            <img src="assets/bottle-pure-cane.png" alt="CANE Pure cane bottle">
+            <span class="trio-shadow" aria-hidden="true"></span>
+          </div>
+          <div class="trio-meta">
+            <div class="trio-head"><span>01 / Pure cane</span><strong>£7</strong></div>
+            <p>Just the plant. Beautifully simple.</p>
+            <div class="trio-pills"><span>Fresh sugarcane</span></div>
+          </div>
+        </article>
+
+        <article class="trio-item is-selected" data-flavour-card="1" tabindex="0" role="button" aria-pressed="true" aria-label="02 Lime and ginger, £7. A little citrus. A little kick.">
+          <div class="trio-bottle-wrap">
+            <img src="assets/bottle-lime-ginger.png" alt="CANE Lime and ginger bottle">
+            <span class="trio-shadow" aria-hidden="true"></span>
+          </div>
+          <div class="trio-meta">
+            <div class="trio-head"><span>02 / Lime &amp; ginger</span><strong>£7</strong></div>
+            <p>A little citrus. A little kick.</p>
+            <div class="trio-pills"><span>Sugarcane</span><span>Lime</span><span>Ginger</span></div>
+          </div>
+        </article>
+
+        <article class="trio-item" data-flavour-card="2" tabindex="0" role="button" aria-pressed="false" aria-label="03 Sobrello, £7. Hibiscus. Cinnamon. Fresh ginger.">
+          <div class="trio-bottle-wrap">
+            <img src="assets/bottle-sobrello.png" alt="CANE Sobrello bottle">
+            <span class="trio-shadow" aria-hidden="true"></span>
+          </div>
+          <div class="trio-meta">
+            <div class="trio-head"><span>03 / Sobrello</span><strong>£7</strong></div>
+            <p>Hibiscus. Cinnamon. Fresh ginger.</p>
+            <div class="trio-pills"><span>Sugarcane</span><span>Hibiscus</span><span>Ginger</span><span>Cinnamon</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mobile-flavour-detail" id="mobile-flavour-detail" aria-live="polite">
+        <div class="trio-head"><strong id="mob-flav-name">02 / Lime &amp; ginger</strong><span>£7</span></div>
+        <p id="mob-flav-note">A little citrus. A little kick.</p>
+        <div class="trio-pills" id="mob-flav-pills"><span>Sugarcane</span><span>Lime</span><span>Ginger</span></div>
+      </div>
+
+      <div class="finale-cta" id="finale-cta">
+        <a class="pill" href="/find-your-cane.html">Try a free sample on Surrey Street <span>↗</span></a>
+      </div>
+    </div>
+
+  </div><!-- /.story-stage -->
+
+  <!-- Scroll-reactive editorial information overlays -->
+  <div class="story-overlays" aria-live="polite">
+    <div class="ov-beat" data-ov="0">
+      <div class="ov-head">
+        <span class="ov-eyebrow">01 / 06 · THE CUT</span>
+        <h1>Nature’s original<br><em>refreshment.</em></h1>
+      </div>
+      <div class="ov-fact">
+        <p>Fresh tropical sugarcane stalks — sliced crisp and raw each weekend morning. Zero syrups, zero refined sugars, nothing added.</p>
+        <span class="ov-cue">SCROLL TO WATCH THE STORY ↓</span>
+      </div>
+    </div>
+
+    <div class="ov-beat" data-ov="1">
+      <div class="ov-head">
+        <span class="ov-eyebrow">02 / 06 · BUNDLED &amp; BROUGHT</span>
+        <h2>Gathered for<br><em>Surrey Street.</em></h2>
+      </div>
+      <div class="ov-fact">
+        <p>Rooted in African &amp; Caribbean tradition. Hand-bundled raw stalks travel straight to our green canopy stall in Croydon, CR0.</p>
+      </div>
+    </div>
+
+    <div class="ov-beat" data-ov="2">
+      <div class="ov-head">
+        <span class="ov-eyebrow">03 / 06 · COLD PRESSED</span>
+        <h2>Crushed cold,<br><em>right before you.</em></h2>
+      </div>
+      <div class="ov-fact">
+        <p>Whole stalks feed between heavy brushed stainless-steel rollers — releasing luminous, unfiltered golden-green juice in seconds.</p>
+      </div>
+    </div>
+
+    <div class="ov-beat" data-ov="3">
+      <div class="ov-head">
+        <span class="ov-eyebrow">04 / 06 · INTO THE MIX</span>
+        <h2>Real fruit, roots<br><em>&amp; warm spice.</em></h2>
+      </div>
+      <div class="ov-fact">
+        <p>Pure cane stays untouched — our signature blends layer fresh lime, peppery ginger, ruby hibiscus petals &amp; aromatic cinnamon.</p>
+      </div>
+    </div>
+
+    <div class="ov-beat" data-ov="4">
+      <div class="ov-head">
+        <span class="ov-eyebrow">05 / 06 · POURED &amp; SEALED</span>
+        <h2>Straight to<br><em>your hands.</em></h2>
+      </div>
+      <div class="ov-fact">
+        <p>Poured cold into clear chilled bottles and capped fresh — ready for your weekend at <strong>£7 per bottle</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Bottom 6-Step Journey Rail -->
+  <nav class="journey-nav story-nav" aria-label="Story chapters">
+    <div class="journey-progress-track" aria-hidden="true"><div class="journey-progress-bar" id="journey-progress-bar"></div></div>
+    <button type="button" class="active" data-jump="0" aria-pressed="true"><span>01</span> Cut</button>
+    <button type="button" data-jump="1" aria-pressed="false"><span>02</span> Bundle</button>
+    <button type="button" data-jump="2" aria-pressed="false"><span>03</span> Press</button>
+    <button type="button" data-jump="3" aria-pressed="false"><span>04</span> Mix</button>
+    <button type="button" data-jump="4" aria-pressed="false"><span>05</span> Pour</button>
+    <button type="button" data-jump="5" aria-pressed="false"><span>06</span> Flavours</button>
+  </nav>
+
 </div>
-<div class="narrative-panel">
-<div class="intro" id="intro"><p class="eyebrow"><span class="small-star">✳</span> NATURE HAD IT RIGHT.</p><h1>Nature’s<br>original<br><em>refreshment.</em></h1><p class="intro-copy">Fresh-pressed sugarcane.<br>Rooted in tradition. Made for right now.</p><a href="/find-your-cane.html" class="text-link">A little taste of the good stuff <span>↗</span></a><div class="intro-image"><img src="assets/sobrello-ingredients.jpg" alt="CANE Sobrello, fresh sugarcane, hibiscus, ginger and lime"><span>REAL ROOTS.<br>REALLY REFRESHING.</span></div><div class="scroll-cue"><span>SCROLL TO SEE THE GOODNESS</span><span>↓</span></div></div>
-<div class="process" id="process" aria-hidden="true"><div class="process-heading"><p class="eyebrow">FROM THE PLANT TO YOUR PALM</p><span id="step-count">01 — 03</span></div><h2 id="process-title">Good things<br><em>start here.</em></h2><p id="process-copy">It all begins with sugarcane. A little sunshine, a lot of natural goodness.</p>
-<svg class="press-visual" viewBox="0 0 520 410" role="img" aria-label="Sugarcane feeds into a press and fresh juice pours into a bottle"><defs><linearGradient id="steel" x1="0" x2="1"><stop stop-color="#a9b6a6"/><stop offset=".4" stop-color="#edf0e3"/><stop offset="1" stop-color="#8a9b87"/></linearGradient><linearGradient id="caneFill"><stop stop-color="#526b3c"/><stop offset=".5" stop-color="#a3ad62"/><stop offset="1" stop-color="#607d48"/></linearGradient><clipPath id="bottleClip"><path d="M350 246h30v26q0 12 15 24v85q0 9-10 9h-40q-10 0-10-9v-85q15-12 15-24z"/></clipPath></defs>
-<ellipse cx="271" cy="391" rx="193" ry="9" fill="#304e3b" opacity=".07"/>
-<g id="cane-feed" transform="translate(0 0)"><g transform="rotate(24 175 125)"><rect x="10" y="92" width="236" height="23" rx="10" fill="url(#caneFill)"/><rect x="10" y="119" width="236" height="23" rx="10" fill="url(#caneFill)"/><g stroke="#d3d5a0" stroke-width="4"><path d="M54 92v23m61-23v23m60-23v23m61-23v23M34 119v23m61-23v23m60-23v23m61-23v23"/></g><ellipse cx="10" cy="103" rx="4" ry="10" fill="#e5dba6"/><ellipse cx="10" cy="130" rx="4" ry="10" fill="#e5dba6"/></g></g>
-<g id="machine"><path d="M183 173l25-50h114l22 50" fill="#dae0cf" stroke="#304e3b" stroke-width="2"/><path d="M187 172h155v126H187z" fill="url(#steel)" stroke="#304e3b" stroke-width="2"/><path d="M187 288h155v14H187z" fill="#304e3b"/><path d="M201 302v77m124-77v77" stroke="#304e3b" stroke-width="9"/><path d="M193 381h24m96 0h24" stroke="#304e3b" stroke-width="5"/><rect x="211" y="187" width="106" height="44" rx="6" fill="#304e3b"/><g id="roller-one" transform="translate(237 209)"><circle r="16" fill="#bec8b2"/><path d="M-12 0h24M0-12v24" stroke="#304e3b" stroke-width="2"/></g><g id="roller-two" transform="translate(289 209)"><circle r="16" fill="#bec8b2"/><path d="M-12 0h24M0-12v24" stroke="#304e3b" stroke-width="2"/></g><path d="M342 227h23v14" fill="none" stroke="#304e3b" stroke-width="9"/><text x="264" y="270" text-anchor="middle" font-family="Georgia" font-size="21" fill="#304e3b">CANE</text></g>
-<path id="juice-stream" d="M365 242v91" stroke="#b8ac5c" stroke-width="5" stroke-linecap="round"/>
-<g id="process-bottle"><path d="M350 246h30v26q0 12 15 24v85q0 9-10 9h-40q-10 0-10-9v-85q15-12 15-24z" fill="#f9faed" fill-opacity=".5" stroke="#304e3b" stroke-width="1.6"/><g clip-path="url(#bottleClip)"><rect id="juice-fill" x="336" y="390" width="60" height="140" fill="#d1c477"/></g><rect x="341" y="324" width="48" height="44" rx="2" fill="#304e3b"/><text x="365" y="350" text-anchor="middle" fill="#d7dfbb" font-size="14" font-family="Georgia">CANE</text><path d="M343 301v75" stroke="white" stroke-width="3" opacity=".7"/></g>
-<g class="diagram-notes" fill="#52644c" font-size="9" font-family="Arial" letter-spacing="2"><text x="25" y="43">01 / FRESH CANE</text><path d="M77 52v28" stroke="#8d9d80"/><text x="195" y="109">02 / THE PRESS</text><text x="400" y="345">03 / POUR</text></g></svg>
-<div class="process-progress"><span class="active">01 &nbsp; THE CANE</span><span>02 &nbsp; THE PRESS</span><span>03 &nbsp; THE POUR</span></div><div class="process-bottom"><span>NOTHING ARTIFICIAL. JUST CANE.</span><span>↓</span></div></div>
-</div></div></section>
+</section>
 
-<section class="signature"><div class="signature-copy"><p class="eyebrow">THE SIGNATURE COLLECTION / 01</p><h2>Say hello<br>to <em>Sobrello.</em></h2><p>A love letter to our roots. Freshly pressed cane juice meets hibiscus flower, cinnamon and fresh ginger.</p><div class="ingredients"><span>HIBISCUS</span><i>✳</i><span>CINNAMON</span><i>✳</i><span>GINGER</span></div><a class="pill" href="/find-your-cane.html">Find your flavour <span>↗</span></a></div><div class="signature-image"><img src="assets/sobrello-ingredients.jpg" alt="Sobrello with hibiscus flowers, cinnamon and ginger" loading="lazy"><span class="image-caption">A LITTLE TRADITION IN EVERY SIP.</span></div></section>
-
-
-</main><footer><div class="footer-top"><span>NATURE’S ORIGINAL REFRESHMENT.</span><a href="#">BACK TO THE TOP ↑</a></div><div class="footer-word">CANE</div><div class="footer-bottom"><span>© <span id="year">2026</span> CANE</span><span>ROOTED IN TRADITION. PRESSED IN CROYDON.</span><a href="https://www.instagram.com/drinkcaneuk/" target="_blank" rel="noopener">INSTAGRAM ↗</a></div></footer>
-<script type="module" src="app.js"></script></body></html>
+<section class="signature" id="signature-sobrella"><div class="signature-copy"><p class="eyebrow">THE SIGNATURE COLLECTION / 01</p><h2>Say hello<br>to <em>Sobrello.</em></h2><p>A love letter to our roots. Freshly pressed cane juice meets hibiscus flower, cinnamon and fresh ginger.</p><div class="ingredients"><span>HIBISCUS</span><i>✳</i><span>CINNAMON</span><i>✳</i><span>GINGER</span></div><a class="pill" href="/find-your-cane.html">Find your flavour <span>↗</span></a></div><div class="signature-image"><img src="assets/sobrello-ingredients.jpg" alt="Sobrello with hibiscus flowers, cinnamon and ginger" loading="lazy"><span class="image-caption">A LITTLE TRADITION IN EVERY SIP.</span></div></section>
+</main>
+<footer><div class="footer-top"><span>NATURE’S ORIGINAL REFRESHMENT.</span><a href="#">BACK TO THE TOP ↑</a></div><div class="footer-word">CANE</div><div class="footer-bottom"><span>© <span id="year">2026</span> CANE</span><span>ROOTED IN TRADITION. PRESSED IN CROYDON.</span><a href="https://www.instagram.com/drinkcaneuk/" target="_blank" rel="noopener">INSTAGRAM ↗</a></div></footer>
+<script type="module" src="app.js?v=9"></script></body></html>
